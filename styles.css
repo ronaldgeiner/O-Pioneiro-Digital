@@ -1,0 +1,151 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e5e7eb;
+}
+
+header {
+    background-color: #4a90e2;
+    display: flex;
+    flex-direction: column;
+}
+
+.titulo-principal {
+    color: #111827;
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.paragrafo-titulo {
+    font-size: 1.5rem;
+    text-align: center;
+    color: #E5E7EB;
+}
+
+.titulo-secundario {
+    font-size: 1.8rem;
+    margin-top: 10px;
+}
+
+.paragrafo-texto-primario,
+.paragrafo-texto-secundario {
+    line-height: 1.6rem;
+    margin-bottom: 20px;
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    background-color: #3a7dcb;
+    padding: 10px, 0;
+
+}
+
+.nav ul {
+    display: flex;
+    padding: 0;
+    margin: 0;
+    gap: 20px 30px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 1.5rem;
+}
+
+.container {
+    display: flex;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 20px auto;
+
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.imagem-noticia-principal {
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.imagem-noticia-secundaria {
+    margin-bottom: 15px;
+    border-radius: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.conteudo-principal {
+    background-color: #f8f9fa;
+    flex: 2;
+    padding: 20px;
+    max-width: 1200;
+
+}
+
+.conteudo-secundario {
+    background-color: #f1f3f5;
+    flex: 1;
+    padding: 20px;
+    max-width: 900px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #4A90E2;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #3A7DCB;
+
+}
+
+footer {
+    background-color: #3a7dcb;
+    color: #E5E7EB;
+    text-align: center;
+    padding: 20px;
+
+}
+
+@media (max-width: 768px) {
+    .container {
+
+        flex-direction: column;
+        margin: 10px;
+    }
+
+    .conteudo-principal,
+    .conteudo-secundario {
+
+        flex: 100%;
+        padding: 15px;
+    }
+
+
+    .titulo-principal {
+        font-size: 1.8rem;
+    }
+
+    .titulo-secundario {
+        font-size: 1.5rem;
+    }
+}
